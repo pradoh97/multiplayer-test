@@ -1,0 +1,33 @@
+[gd_scene load_steps=2 format=3 uid="uid://dpmahgiruhecx"]
+
+[ext_resource type="Script" uid="uid://bw2ywp1ietsjx" path="res://multiplayer/mode_selector.gd" id="1_0wa8s"]
+
+[node name="ModeSelector" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0wa8s")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Server" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Server"
+
+[node name="Client1" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Client1"
+
+[node name="Client2" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Client2"
+
+[connection signal="pressed" from="VBoxContainer/Server" to="." method="_on_server_pressed"]
+[connection signal="pressed" from="VBoxContainer/Client1" to="." method="_on_client_pressed" binds= [1]]
+[connection signal="pressed" from="VBoxContainer/Client2" to="." method="_on_client_pressed" binds= [2]]

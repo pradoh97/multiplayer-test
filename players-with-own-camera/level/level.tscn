@@ -1,0 +1,61 @@
+[gd_scene load_steps=4 format=3 uid="uid://3qlte4ynrk7f"]
+
+[sub_resource type="Gradient" id="Gradient_yy828"]
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_7lnir"]
+gradient = SubResource("Gradient_yy828")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5gx2l"]
+size = Vector2(130, 30)
+
+[node name="Level" type="Node2D"]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
+position = Vector2(0, 14.75)
+scale = Vector2(0.50781244, 30.5)
+texture = SubResource("GradientTexture1D_7lnir")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0, 15)
+shape = SubResource("RectangleShape2D_5gx2l")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="."]
+position = Vector2(242.99998, -91)
+rotation = -0.5235988
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D2"]
+position = Vector2(0, 14.75)
+scale = Vector2(0.50781244, 30.5)
+texture = SubResource("GradientTexture1D_7lnir")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(0, 15)
+shape = SubResource("RectangleShape2D_5gx2l")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="."]
+position = Vector2(-194.00002, -15.000015)
+rotation = 1.0471976
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D3"]
+position = Vector2(0, 14.75)
+scale = Vector2(0.50781244, 30.5)
+texture = SubResource("GradientTexture1D_7lnir")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3"]
+position = Vector2(0, 15)
+shape = SubResource("RectangleShape2D_5gx2l")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="."]
+position = Vector2(17.000004, -178.00002)
+rotation = 2.0943952
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D4"]
+position = Vector2(0, 14.75)
+scale = Vector2(0.50781244, 30.5)
+texture = SubResource("GradientTexture1D_7lnir")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4"]
+position = Vector2(0, 15)
+shape = SubResource("RectangleShape2D_5gx2l")
